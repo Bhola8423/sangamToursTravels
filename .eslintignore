@@ -1,0 +1,10 @@
+# Ignore local vendor files (minified)
+src/assets/js/*.min.js
+src/assets/js/**/*.min.js
+# Also ignore source maps for vendor
+src/assets/js/*.map
+src/assets/js/**/*.map
+
+# Ignore compiled CSS in assets if you're getting vendor warnings
+src/assets/css/*.min.css
+src/assets/css/**/*.min.css
